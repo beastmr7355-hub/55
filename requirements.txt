@@ -1,0 +1,13 @@
+aiohttp
+aiofiles
+asyncio
+requests
+pymongo
+python-dotenv
+Flask
+pytgcalls
+psutil
+isodate
+Pillow
+pyrogram==2.0.106
+TgCrypto
